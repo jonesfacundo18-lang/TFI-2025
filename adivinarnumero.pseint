@@ -1,0 +1,29 @@
+Algoritmo AdivinarNumero
+	Definir secreto, num, intentos, dif Como Entero
+	
+	secreto <- Azar(25) + 1
+	intentos <- 0
+	
+	Repetir
+		Escribir "Numero (1-25):"
+		Leer num
+		intentos <- intentos + 1
+		
+		Si num = secreto Entonces
+			Escribir "Correcto! Lo lograste en ", intentos, " intentos"
+		SiNo
+			dif <- num - secreto
+			Si dif < 0 Entonces
+				dif <- dif * operando -1
+			FinSi
+			
+			Si dif <= 3 Entonces
+				Escribir "Cercano"
+			SiNo
+				Escribir "Alejado"
+			FinSi
+		FinSi
+		
+	Hasta Que num = secreto
+	
+FinAlgoritmo

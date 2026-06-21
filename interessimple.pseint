@@ -1,0 +1,18 @@
+Algoritmo InteresSimple
+	Definir capital, tiempo, interes Como Real
+	Definir tasa Como Real
+	
+	tasa <- 0.05  // tasa fija 5% anual
+	
+	Escribir "La tasa que se usa es: ", tasa
+	
+	Escribir "Capital:"
+	Leer capital
+	Escribir "Tiempo en años:"
+	Leer tiempo
+	
+	interes <- capital * tasa * tiempo
+	
+	Escribir "El interes es: ", interes
+	
+FinAlgoritmo

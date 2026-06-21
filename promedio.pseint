@@ -1,0 +1,33 @@
+Algoritmo Promedio
+	Definir num Como Real
+	Definir suma Como Real
+	Definir cont, i Como Entero
+	Definir sigue Como Logico
+	
+	suma <- 0
+	cont <- 0
+	sigue <- Verdadero
+	
+	Para i <- 1 Hasta 10 Con Paso 1 Hacer
+		Si sigue Entonces
+			Escribir "Numero ", i, ":"
+			Leer num
+			
+			Si num < 0 Entonces
+				sigue <- Falso
+			SiNo
+				suma <- suma + num
+				cont <- cont + 1
+			FinSi
+		FinSi
+	FinPara
+	
+	Si cont > 0 Entonces
+		Escribir "Cantidad de numeros validos: ", cont
+		Escribir "Suma: ", suma
+		Escribir "Promedio: ", suma / cont
+	SiNo
+		Escribir "No se cargo ningun numero valido"
+	FinSi
+	
+FinAlgoritmo

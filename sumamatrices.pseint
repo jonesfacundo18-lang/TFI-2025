@@ -1,0 +1,44 @@
+Algoritmo SumaMatrices
+	Definir f, c, i, j Como Entero
+	Definir a, b, r Como Real
+	
+	Dimension a[10,10]
+	Dimension b[10,10]
+	Dimension r[10,10]
+	
+	Escribir "Filas:"
+	Leer f
+	Escribir "Columnas:"
+	Leer c
+	
+	Escribir "--- Matriz A ---"
+	Para i <- 1 Hasta f Con Paso 1 Hacer
+		Para j <- 1 Hasta c Con Paso 1 Hacer
+			Escribir "A[", i, ",", j, "]:"
+			Leer a[i,j]
+		FinPara
+	FinPara
+	
+	Escribir "--- Matriz B ---"
+	Para i <- 1 Hasta f Con Paso 1 Hacer
+		Para j <- 1 Hasta c Con Paso 1 Hacer
+			Escribir "B[", i, ",", j, "]:"
+			Leer b[i,j]
+		FinPara
+	FinPara
+	
+	Para i <- 1 Hasta f Con Paso 1 Hacer
+		Para j <- 1 Hasta c Con Paso 1 Hacer
+			r[i,j] <- a[i,j] + b[i,j]
+		FinPara
+	FinPara
+	
+	Escribir "--- Resultado A+B ---"
+	Para i <- 1 Hasta f Con Paso 1 Hacer
+		Para j <- 1 Hasta c Con Paso 1 Hacer
+			Escribir Sin Saltar r[i,j], "  "
+		FinPara
+		Escribir ""
+	FinPara
+	
+FinAlgoritmo
